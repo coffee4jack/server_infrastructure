@@ -1,1 +1,6 @@
+https://github.com/coffee4jack/server_infrastructure.git
+
 git pull origin && terraform apply -auto-approve
+
+docker network ls
+
