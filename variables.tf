@@ -35,3 +35,12 @@ variable "nextcloud_port" {
   type        = number
   default     = 8082
 }
+
+variable "nextcloud_trusted_domains" {
+  description = "Lista ordenada de hosts autorizados en Nextcloud"
+  type        = list(string)
+  default = [
+    # "localhost",
+    # "192.168.1.0/24",
+  ]
+}
