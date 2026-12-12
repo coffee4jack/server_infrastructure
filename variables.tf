@@ -40,7 +40,7 @@ variable "nextcloud_trusted_domains" {
   description = "Lista ordenada de hosts autorizados en Nextcloud"
   type        = list(string)
   default = [
-    # "localhost",
-    # "192.168.1.0/24",
+    "localhost",
+    "192.168.1.13",
   ]
 }
