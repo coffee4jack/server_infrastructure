@@ -5,15 +5,16 @@ variable "postgres_db" {
 }
 
 variable "postgres_user" {
-  description = "Usuario de PostgreSQL"
+  description = "Usuario de PostgreSQL para Nextcloud"
   type        = string
   default     = "nextcloud"
 }
 
 variable "postgres_password" {
-  description = "Contraseña de PostgreSQL"
+  description = "Password del usuario de PostgreSQL para Nextcloud"
   type        = string
   sensitive   = true
+  default     = "Ocarina1@3"
 }
 
 variable "nextcloud_admin_user" {
@@ -26,6 +27,7 @@ variable "nextcloud_admin_password" {
   description = "Contraseña del administrador inicial de Nextcloud"
   type        = string
   sensitive   = true
+  default     = "Ocarina1@3"
 }
 
 variable "nextcloud_port" {
