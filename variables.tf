@@ -33,5 +33,5 @@ variable "nextcloud_admin_password" {
 variable "nextcloud_port" {
   description = "Puerto externo para acceder a Nextcloud"
   type        = number
-  default     = 8080
+  default     = 8082
 }
