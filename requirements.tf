@@ -1,4 +1,3 @@
-
 terraform {
   required_version = ">= 1.5.0"
 
@@ -10,6 +9,8 @@ terraform {
   }
 }
 
-provider "docker" {
-  host = var.docker_host
+provider "docker" {}
+
+resource "docker_network" "nextcloud_net" {
+  name = "nextcloud_network"
 }
